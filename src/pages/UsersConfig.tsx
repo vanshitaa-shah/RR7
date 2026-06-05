@@ -7,7 +7,7 @@ export default function UsersConfig() {
   return (
     <div className="page">
       <h1>Users</h1>
-      <p className="badge">Approach 1 - data loaded via route loader</p>
+      <p className="badge">Approach 2 - data loaded via route loader</p>
       <ul className="user-list">
         {users.map((u) => (
           <li key={u.id}>

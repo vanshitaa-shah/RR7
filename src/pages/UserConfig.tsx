@@ -8,7 +8,7 @@ export default function UserConfig() {
     <div className="page">
       <Link to="/users" className="back-link">← Back to Users</Link>
       <h1>{user.name}</h1>
-      <p className="badge">Approach 1 - data loaded via route loader</p>
+      <p className="badge">Approach 2 - data loaded via route loader</p>
       <dl className="detail-list">
         <dt>Username</dt><dd>@{user.username}</dd>
         <dt>Email</dt><dd>{user.email}</dd>

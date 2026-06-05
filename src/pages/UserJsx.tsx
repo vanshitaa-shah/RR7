@@ -42,7 +42,7 @@ export default function UserJsx() {
     <div className="page">
       <Link to="/users" className="back-link">← Back to Users</Link>
       <h1>{user.name}</h1>
-      <p className="badge">Approach 2 - data fetched via useEffect + useParams</p>
+      <p className="badge">Approach 1 - data fetched via useEffect + useParams</p>
       <dl className="detail-list">
         <dt>Username</dt><dd>@{user.username}</dd>
         <dt>Email</dt><dd>{user.email}</dd>

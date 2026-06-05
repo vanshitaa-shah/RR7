@@ -33,7 +33,7 @@ export default function UsersJsx() {
   return (
     <div className="page">
       <h1>Users</h1>
-      <p className="badge">Approach 2 - data fetched via useEffect</p>
+      <p className="badge">Approach 1 - data fetched via useEffect</p>
       <ul className="user-list">
         {users.map((u) => (
           <li key={u.id}>
