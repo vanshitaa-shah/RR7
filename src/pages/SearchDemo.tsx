@@ -1,4 +1,4 @@
-import { useSearchParams } from "react-router-dom";
+import { useSearchParams } from "react-router";
 
 const ITEMS = [
   "React Router",
@@ -15,10 +15,10 @@ const ITEMS = [
 
 export default function SearchDemo() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const q = searchParams.get("q") ?? "";
+  const query = searchParams.get("query") ?? "";
 
   const filtered = ITEMS.filter((item) =>
-    item.toLowerCase().includes(q.toLowerCase())
+    item.toLowerCase().includes(query.toLowerCase()),
   );
 
   return (
@@ -29,13 +29,13 @@ export default function SearchDemo() {
         className="search-input"
         type="text"
         placeholder="Filter…"
-        value={q}
+        value={query}
         onChange={(e) =>
-          setSearchParams(e.target.value ? { q: e.target.value } : {})
+          setSearchParams(e.target.value ? { query: e.target.value } : {})
         }
       />
       <p className="url-display">
-        Current URL param: <code>{q ? `?q=${q}` : "(empty)"}</code>
+        Current URL param: <code>{query ? `?query=${query}` : "(empty)"}</code>
       </p>
       <ul className="simple-list">
         {filtered.length > 0 ? (

@@ -5,7 +5,7 @@
 
 // APPROACH 2: Data Mode  ──────────────────────────────────────────────
 
-import { RouterProvider } from "react-router-dom";
+import { RouterProvider } from "react-router";
 import { router } from "./router/config-router";
 
 function App() {

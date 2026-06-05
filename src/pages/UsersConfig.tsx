@@ -1,4 +1,4 @@
-import { useLoaderData, Link } from "react-router-dom";
+import { useLoaderData, Link } from "react-router";
 import type { User } from "../router/user-loaders";
 
 export default function UsersConfig() {
